@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.timoteo400.twa",
+    "sha256_cert_fingerprints": [
+      "E4:90:FD:22:ED:DF:2E:53:26:54:14:EA:24:8C:89:9B:A4:17:D7:90:09:F8:7C:44:1A:CB:08:81:47:D9:3A:C7"
+    ]
+  }
+}]
